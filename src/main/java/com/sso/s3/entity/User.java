@@ -6,6 +6,7 @@ import java.time.LocalDateTime;
 import com.baomidou.mybatisplus.annotation.FieldFill;
 import com.baomidou.mybatisplus.annotation.TableField;
 import com.baomidou.mybatisplus.annotation.TableName;
+import com.sso.s3.assist.SexEnum;
 
 import lombok.Data;
 
@@ -19,6 +20,14 @@ public class User implements Serializable{
     private String name;
     private Integer age;
     private String email;
+    private SexEnum sex;
+
+    @TableField(exist = false)   // ★ 告诉 MP：表里没这个列，别参与 SQL
+    private Integer sexValue;
+    
+    public Integer getSexValue() {
+        return sex == null ? null : sex.getCode();
+    }
 
     @TableField(fill = FieldFill.UPDATE, value = "update_time")
     private LocalDateTime updateTime;

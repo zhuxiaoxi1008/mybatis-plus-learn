@@ -7,7 +7,9 @@ Content-Type: application/json
 
 {
   "name": "test",
-  "age": 18
+  "age": 18,
+  "email": "test@163.com",
+  "sex": 0
 }
 
 ### 批量新建 user
