@@ -1,0 +1,69 @@
+@BASE_URL=http://127.0.0.1:8080
+
+
+### 新建 user
+POST {{BASE_URL}}/user/save
+Content-Type: application/json
+
+{
+  "name": "test",
+  "age": 18
+}
+
+### 批量新建 user
+POST {{BASE_URL}}/user/saveBatch
+Content-Type: application/json
+
+[
+  {
+    "name": "Jane1",
+    "age": 20
+  },
+  {
+    "name": "Jane2",
+    "age": 21
+  }
+]
+
+### 新建或更新 user
+POST {{BASE_URL}}/user/saveOrUpdate
+Content-Type: application/json
+
+{
+  "id": 11,
+  "name": "Stondy1",
+  "age": 18
+}
+
+### 删除 user
+POST {{BASE_URL}}/user/remove/2135669383273693185
+
+### 更新 user
+POST {{BASE_URL}}/user/update
+Content-Type: application/json
+
+{
+  "id": 2,
+  "name": "Stondy11111",
+  "age": 1000
+}
+
+### 根据 id 获取 user
+GET {{BASE_URL}}/user/get/3
+
+### 获取单个 user
+GET {{BASE_URL}}/user/getOne
+
+### 获取 user 列表
+GET {{BASE_URL}}/user/list/map
+
+### 获取 user 列表
+GET {{BASE_URL}}/user/list
+
+### 获取 user 列表
+POST {{BASE_URL}}/user/list/page?current=3&size=5
+Content-Type: application/json
+
+### count
+GET {{BASE_URL}}/user/count
+

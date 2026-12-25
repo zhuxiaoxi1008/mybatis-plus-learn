@@ -1,0 +1,19 @@
+# DataSource Config
+spring:
+  devtools:
+    restart:
+      enabled: true
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://127.0.0.1:5432/mybatis
+    username: root
+    password: 123456
+  sql:
+    init:
+      mode: never # always          # 可选：需要执行脚本时用
+      schema-locations: classpath:db/schema-pg.sql
+      data-locations: classpath:db/data-pg.sql
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
