@@ -24,7 +24,7 @@ public class User implements Serializable{
     private SexEnum sex;
 
     @TableLogic(value = "0", delval = "1")
-    private Long deleted;
+    private Long deleted = 0L;
 
     @TableField(exist = false)   // ★ 告诉 MP：表里没这个列，别参与 SQL
     private Integer sexValue;

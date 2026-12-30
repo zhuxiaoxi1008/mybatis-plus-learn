@@ -1,0 +1,15 @@
+@BASE_URL=http://127.0.0.1:8080
+
+
+### 新建 order
+POST {{BASE_URL}}/order/save
+Content-Type: application/json
+
+{
+    "name": "order1",
+    "description": "order1 description",
+    "content": "order1 content"
+}
+
+### 获取 order 列表
+GET {{BASE_URL}}/order/list
