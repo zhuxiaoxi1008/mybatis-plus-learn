@@ -38,7 +38,7 @@ Content-Type: application/json
 }
 
 ### 删除 user
-POST {{BASE_URL}}/user/remove/2135669383273693185
+POST {{BASE_URL}}/user/remove/2138117856704536578
 
 ### 更新 user
 POST {{BASE_URL}}/user/update

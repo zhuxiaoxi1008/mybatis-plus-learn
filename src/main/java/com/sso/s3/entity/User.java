@@ -5,6 +5,7 @@ import java.time.LocalDateTime;
 
 import com.baomidou.mybatisplus.annotation.FieldFill;
 import com.baomidou.mybatisplus.annotation.TableField;
+import com.baomidou.mybatisplus.annotation.TableLogic;
 import com.baomidou.mybatisplus.annotation.TableName;
 import com.sso.s3.assist.SexEnum;
 
@@ -21,6 +22,9 @@ public class User implements Serializable{
     private Integer age;
     private String email;
     private SexEnum sex;
+
+    @TableLogic(value = "0", delval = "1")
+    private Long deleted;
 
     @TableField(exist = false)   // ★ 告诉 MP：表里没这个列，别参与 SQL
     private Integer sexValue;

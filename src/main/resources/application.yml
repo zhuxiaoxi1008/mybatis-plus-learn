@@ -14,6 +14,13 @@ spring:
       schema-locations: classpath:db/schema-pg.sql
       data-locations: classpath:db/data-pg.sql
 mybatis-plus:
+  # global-config:
+  #   db-config:
+  #     id-type: auto
+  #     table-underline: true
+  #     logic-delete-field: deleted
+  #     logic-delete-value: 1
+  #     logic-not-delete-value: 0
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
 
