@@ -11,6 +11,5 @@ import com.sso.s3.service.OrderService;
 @Service
 @DS("slave")
 public class OrderServiceImpl extends CrudRepository<OrderMapper, Order> implements OrderService {
-    //TODO
 
 }
